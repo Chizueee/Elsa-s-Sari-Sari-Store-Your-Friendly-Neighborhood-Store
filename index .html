@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="logo.jpg" type="image/jpg">
+  <title>Elsa’s Sari-Sari Store – Your Friendly Neighborhood Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="logo.jpg" alt="Elsa’s Sari-Sari Store Logo" loading="lazy">
+        <h1>Elsa’s Sari-Sari Store</h1>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+      <nav class="nav">
+        <a href="#dashboard">Home</a>
+        <a href="#home">About</a>
+        <a href="#product">Products</a>
+        <a href="#choose">Why Choose Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="dashboard" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <img src="logo.jpg" alt="Elsa’s Sari-Sari Store Logo" class="hero-logo">
+    <h1 class="hero-title">Elsa’s Sari-Sari Store</h1>
+    <p class="hero-tagline">Your Neighborhood Essentials, Just Around the Corner.</p>
+    <a href="#product" class="cta-btn">Browse Products</a>
+  </div>
+</section>
+
+
+ <section id="home" class="hero reveal">
+  <div class="hero-about">
+    <h2>About Us</h2>
+    <p>
+      At <strong>Elsa’s Sari-Sari Store</strong>, we’ve been a friendly neighbourhood stop for over 14 years — bringing you tasty snacks, refreshing drinks, and everyday essentials at fair, heartfelt prices.  
+      Located right in your community, we believe shopping should feel simple, personal and close-to-home.  
+      Whether you just need a quick bite, a household supply or your favourite “tingi” item — we’re here with a smile, ready to serve.
+    </p>
+  </div>
+</section>
+
+
+
+
+    <section id="product" class="section light-bg reveal">
+      <div class="container">
+        <h2>Our Products</h2>
+        <div class="products-grid">
+          <div class="product-card">
+            <img src="p2.jpg" alt="Assorted Snacks like Chips and Biscuits" loading="lazy">
+            <h3>Assorted Snacks (Chips & Biscuits)</h3>
+            <p class="price">₱11 - ₱30</p>
+            <p>Crunchy and delicious snacks for any craving!</p>
+            <a href="#" class="btn">View Details</a>
+          </div>
+          <div class="product-card">
+            <img src="p1.jpg" alt="Soft Drinks" loading="lazy">
+            <h3>Soft Drinks</h3>
+            <p class="price">₱14 - ₱30</p>
+            <p>Refreshing beverages to quench your thirst.</p>
+            <a href="#" class="btn">View Details</a>
+          </div>
+          <div class="product-card">
+            <img src="p3.jpg" alt="Candies and Gummies" loading="lazy">
+            <h3>Candies & Gummies</h3>
+            <p class="price">₱1 - ₱5</p>
+            <p>Sweet treats for kids and adults alike.</p>
+            <a href="#" class="btn">View Details</a>
+          </div>
+          <div class="product-card">
+            <img src="house.jpg" alt="Household Items" loading="lazy">
+            <h3>Household Items</h3>
+            <p class="price">₱20 - ₱200</p>
+            <p>Essential everyday supplies for your home.</p>
+            <a href="#" class="btn">View Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="choose" class="section dark-bg reveal">
+      <div class="container">
+        <h2>Why Choose Us</h2>
+        <div class="why-content">
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Conveniently located in your neighbourhood.</li>
+            <li><i class="fas fa-box-open"></i> Wide selection of snacks, drinks & household goods.</li>
+            <li><i class="fas fa-users"></i> Friendly service and fair pricing.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact reveal">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> 65 C Road 23 Project 8 Bahay Toro, Quezon City</li>
+            <li><a href="https://www.facebook.com/share/1Pks9qs76C/" target="_blank"><i class="fab fa-facebook-f"></i> Follow us on Facebook</a></li>
+            <li><a href="tel:+639685415613"><i class="fas fa-phone"></i> 0968 541 5613</a></li>
+            <li><a href="mailto:elsaasuncion23@gmail.com"><i class="fas fa-envelope"></i> elsaasuncion23@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+  <p class="footer-credit">
+  &copy; 2025 <span class="brand-name">Elsa’s Sari-Sari Store</span> | All rights reserved  
+  <br>
+  Designed & Developed by <a href="https://www.instagram.com/_chizue/?utm_source=ig_web_button_share_sheet" target="_blank" rel="fb">Chyn</a>
+</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+
+    // Reveal Animation on Scroll
+    document.addEventListener("DOMContentLoaded", function () {
+      const reveals = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      }, { threshold: 0.15 });
+      reveals.forEach((el) => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
